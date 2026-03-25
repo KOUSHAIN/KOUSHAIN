@@ -1,3 +1,4 @@
+<img width="1813" height="455" alt="BANNER" src="https://github.com/user-attachments/assets/a4e32530-0d77-4988-9bb0-7624f0104386" />
 # 💫 About Me:
 ## 👋 Hey there!<br><br>I’m the kind of person who opens 50 tabs to “learn something” and ends up redesigning everything instead. A curious mix of logic and creativity — part coder, part sketch artist, and full-time overthinker of elegant solutions.<br><br>I enjoy turning messy ideas into clean, structured systems [ MAYBE MY OCDs ACTING UP !! ] (and sometimes turning clean systems back into chaos just to understand them better 😄). Whether it’s debugging code, sketching concepts, or connecting abstract theory to real-world scenarios, I like making things *click*.<br><br>* 🔭 Currently working on: figuring things out… one bug at a time<br>* 🤝 Looking to collaborate on: projects that make me say “wait, that’s actually cool”<br>* 🧠 Learning: how to think better, not just code better<br>* 💬 Ask me about: breaking down complex ideas into something your brain actually enjoys<br>* ⚡ Fun fact: I debug faster when I complain about the bug out loud<br><br>If you're into building, experimenting, or just figuring out *why things work the way they do*, we’ll probably get along.<br>
 
@@ -19,3 +20,4 @@
 [![](https://visitcount.itsvg.in/api?id=KOUSHAIN&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
